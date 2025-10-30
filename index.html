@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spin Wheel Gamification</title>
+    <!-- main css file  -->
+    <link rel="stylesheet" href="./style.css">
+    <!-- jQuery file  -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+    <!-- Confetti Effects JS Library -->
+    <script
+        src="https://cdn.jsdelivr.net/npm/tsparticles-preset-confetti@2/tsparticles.preset.confetti.bundle.min.js"></script>
+
+</head>
+
+<body>
+    <section class="spin-wheel-section">
+        <div class="container">
+            <div class="wheel-and-form-wrapper-div">
+                <div class="popup-background1 dsp-none">
+                    <div class="wheel-popup-parent-div">
+
+                        <!-- spin-wheel starts here -->
+                        <div class="wheel-main-div">
+                            <img class="decision-notch-img" src="assets/notch-logo.png" alt="notch-logo">
+                            <div class="spin-wheel-div">
+                                <img src="assets/spin-wheel.png" alt="" class="spin-wheel-img">
+                            </div>
+                            <button class="spin-wheel-button">Spin the Wheel</button>
+                            <div class="display-value"></div>
+                        </div>
+                        <!-- spin-wheel ends here  -->
+
+                        <!-- screen-1 starts here -->
+                        <div class="popup-screen-1">
+                            <div class="popup-cancel-div">
+                                <img src="assets/cancel-icon (1).png" alt="popup-cancel-img">
+                            </div>
+                            <form action="">
+                                <input type="text" name="" id="" placeholder="Name" class="form-input-field">
+                                <input type="text" name="" id="" placeholder="Mobile No." class="form-input-field">
+
+                                <div class="form-submit-btn">
+                                    <button id="showHide">Submit</button>
+                                </div>
+                            </form>
+                        </div>
+                        <!-- screen-1 ends here  -->
+
+                        <!-- screen-2  starts here -->
+                        <div class="popup-screen-2 dsp-none">
+                            <div class="popup-cancel-div">
+                                <img src="assets/cancel-icon (1).png" alt="popup-cancel-img">
+                            </div>
+                            <div class="coupon-won-text-div">
+                                <p>Congratulations</p>
+                                <span>You have won a coupon</span>
+                            </div>
+                            <div class="gift-coupon-div">
+                                <img src="assets/gift.png" alt="gift-hamper-img">
+                                <span id="couponCode">( Coupon Code )</span>
+                            </div>
+                            <div class="reedom-share-parent-div">
+                                <div class="reedom-btn-div common-prop-btn">
+                                    <button>Reedeem</button>
+                                </div>
+                                <div class="copy-btn-div common-prop-btn">
+                                    <button id="copyBtn" onclick="copyText('#couponCode')">Copy</button>
+                                </div>
+                                <!-- Share button with tooltip -->
+                                <div class="tooltip-main-div">
+                                    <input type="checkbox" id="tooltip-input-check">
+                                    <label for="tooltip-input-check">Share</label>
+                                    <div class="media-icons">
+                                        <a href="https://www.facebook.com/" target="_blank">
+                                            <img src="assets/facebook.png" alt="facebook-icon">
+                                        </a>
+                                        <a href="https://twitter.com/" target="_blank">
+                                            <img src="assets/twitter.png" alt="twitter-icon">
+                                        </a>
+                                        <a href="https://www.instagram.com/" target="_blank">
+                                            <img src="assets/instagram1.png" alt="instagram-icon">
+                                        </a>
+                                        <a href="https://wa.me/whatsappphonenumber/?text=urlencodedtext"
+                                            target="_blank">
+                                            <img src="assets/whatsapp.png" alt="whatsapp-icon">
+                                        </a>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                        <!-- screen-2 ends here  -->
+
+                    </div>
+                </div>
+                <!-- wheel-icon-popup -->
+                <div class="wheel-icon-popup-tab">
+                    <img src="assets/spin-wheel-icon (1).png" alt="wheel-icon-popup">
+                    <button id="wheel-icon-popup-btn">Try Your Luck</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- JS file is here  -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

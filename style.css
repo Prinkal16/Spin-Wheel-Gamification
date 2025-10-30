@@ -1,0 +1,363 @@
+/* Google fonts is here  */
+/* @import url('https://fonts.googleapis.com/css2?family=Raleway:wght@200;300;400;500;600;700&display=swap'); */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600&family=Raleway:wght@200;300;400;500;600;700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Raleway', sans-serif;
+}
+/* .container {
+    max-width: 1140px;
+    margin: 0 auto;
+} */
+
+/* ========= Wheel =============== */
+.wheel-main-div {
+    position: relative;
+    z-index: 1;
+}
+.spin-wheel-div {
+    margin: 17px;
+}
+.spin-wheel-img {
+    max-width: 380px;
+    height: auto;
+}
+.decision-notch-img {
+    position: absolute;
+    max-width: 110px;
+    height: auto;
+    left: 39%;
+    top: 30%;
+    z-index: 2;
+}
+.spin-wheel-button {
+    display: block;
+    margin: 0 auto;
+    padding: 10px 40px;
+    cursor: pointer;
+    background-color: #00a959;
+    border-radius: 25px;
+    color: white;
+    font-size: 20px;
+    border: none;
+    font-family: 'Raleway', sans-serif;
+}
+.display-value {
+    text-align: center;
+    padding: 20px;
+    font-size: 20px;
+}
+.spin-wheel-button:hover {
+    background-color: #008345;
+    border-color: #00763e;
+    color: #fff;
+}
+.blur {
+    animation: blur 10s;
+}
+@keyframes blur {
+    0% {
+        filter: blur(1.5px);
+    }
+    80% {
+        filter: blur(1.5px);
+    }
+    100% {
+        filter: blur(0px);
+    }
+}
+.popup-background1{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    /* z-index: 1000000; */
+    background-color: rgba(0, 0, 0, 0.8);
+    -webkit-transition: all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    transition: all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    animation: fadeInAnimation ease 1s;
+    animation-iteration-count: 1;
+    animation-fill-mode: forwards;
+}
+/* ----------------------------------------- */
+/* ========== screen-1 =================== */
+.form-input-field{
+    display: block;
+    margin: 20px;
+    width: 70%;
+    height: 35px;
+    outline: none;
+    border: solid 1px #fff;
+    border-radius: 18px;
+    padding: 0px 14px;
+    font-family: "Raleway", sans-serif;
+}
+.form-submit-btn{
+    display: flex;
+    justify-content: space-around;
+}
+.form-submit-btn button{
+    padding: 8px 31px;
+    cursor: pointer;
+    background-color: #00a959;
+    border-radius: 25px;
+    color: white;
+    font-size: 17px;
+    border: none;
+    font-family: 'Raleway', sans-serif;
+}
+.form-submit-btn button:hover{
+    background-color: #008345;
+    border-color: #00763e;
+    color: #fff;
+}
+.popup-screen-1{
+    background: #FFDF51;
+    max-width: 400px;
+    border-radius: 10px;
+    width: 100%;
+    height: 180px;
+    position: relative;
+    transform: scale(1) translate(-14%, -15%);
+    padding-left: 40px;
+}
+.wheel-popup-parent-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.popup-cancel-div{
+    position: absolute;
+    top: -13%;
+    right: -5%;
+    cursor: pointer;
+}
+.popup-cancel-div img:hover{
+    animation: spinAround 0.5s linear 1;
+}
+@keyframes spinAround {
+	from {
+		transform: rotate(0deg)
+	}
+	to {
+		transform: rotate(180deg);
+	}
+}
+.popup-cancel-div img{
+    max-width: 44px;
+}
+/* ------------------------------------- */
+
+/* ============= screen-2 ================ */
+.popup-screen-2{
+    background: #FFDF51;
+    max-width: 400px;
+    width: 100%;
+    height: 185px;
+    border-radius: 8px;
+    transform: scale(1) translate(-22%, -14%);
+    padding: 16px;
+}
+.coupon-won-text-div{
+    text-align: center;
+    margin-bottom: 15px;
+}
+.coupon-won-text-div p{
+    font-size: 22px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+.coupon-won-text-div span{
+    font-weight: 700;
+    font-size: 17px;
+}
+.gift-coupon-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+.gift-coupon-div img{
+    max-width: 45px;
+}
+.reedom-share-parent-div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+}
+.common-prop-btn button{
+    cursor: pointer;
+    border-radius: 15px;
+    border: none;
+    background: #00a959;
+    color: #fff;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 500;
+}
+.common-prop-btn button:hover{
+    background: #fd3a3a;
+    border-color: #fd3a3a;
+    box-shadow: 0 0 0 0.2rem rgb(253 58 58 / 50%);
+}
+.reedom-btn-div button{
+    padding: 5px 12px;
+}
+.share-btn-div button, .copy-btn-div button{
+    padding: 5px 20px;
+}   
+.dsp-none{
+    display: none;
+}
+/* -------------------------------------- */
+/* ============ Share button with Tooltip ======== */
+.tooltip-main-div {
+    position: absolute;
+    left: 84%;
+    top: 82%;
+    transform: translate(-50%, -50%);
+}
+.tooltip-main-div label {
+    position: relative;
+    background: #00a959;
+    padding: 5px 20px;
+    border-radius: 35px;
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #fff;
+    cursor: pointer;
+    box-shadow: 0 0 4px rgb(0 0 0 / 50%);
+    transition: all 0.3s ease;
+}
+.tooltip-main-div label:hover {
+    background: #fd3a3a;
+    border-color: #fd3a3a;
+    box-shadow: 0 0 0 0.2rem rgb(253 58 58 / 50%);
+}
+.tooltip-main-div label::before {
+    content: 'Cancel';
+    position: absolute;
+    padding: 5px 17px;
+    left: 0px;
+    top: 0;
+    padding: -1px;
+    font-size: 13px;
+    background: #fd3a3a;
+    border-radius: 35px;
+    opacity: 0;
+}
+#tooltip-input-check {
+    display: none;
+}
+#tooltip-input-check:checked~label::before {
+    opacity: 1;
+}
+.media-icons {
+    position: absolute;
+    left: -50%;
+    top: -125px;
+    transform: translateY(193%);
+    background: #fff;
+    height: auto;
+    width: 200%;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    border-radius: 30px;
+    padding: 0px;
+    z-index: 1;
+    opacity: 0;
+    pointer-events: none;
+    box-shadow: 0 0 4px rgb(0 0 0 / 50%);
+    transition: all 0.3s ease;
+}
+#tooltip-input-check:checked~.media-icons {
+    opacity: 1;
+    pointer-events: auto;
+    top: -40px;
+}
+.media-icons::before {
+    content: '';
+    width: 18px;
+    height: 18px;
+    position: absolute;
+    left: 50%;
+    background: #fff;
+    bottom: -9px;
+    transform: translateX(-50%) rotate(45deg);
+    z-index: -1;
+    top: -11%;
+}
+.media-icons a {
+    transition: all 0.3s ease;
+}
+.media-icons a:hover {
+    transform: translateY(-2px);
+}
+.media-icons img{
+    display: block;
+    margin: 7px auto;
+    width: 85%;
+}
+/* ======== wheel-icon popup tab ============ */
+.wheel-icon-popup-tab{
+    position: fixed;
+    right: 25px;
+    bottom: 95px;
+    z-index: -1;
+    display: block;
+}
+.wheel-icon-popup-tab img{
+    display: block;
+    margin: 8px 33px;
+}
+#wheel-icon-popup-btn{
+    padding: 8px 20px;
+    cursor: pointer;
+    background-color: #00a959;
+    border-radius: 25px;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    font-family: 'Raleway', sans-serif;
+}
+#wheel-icon-popup-btn:hover{
+    background-color: #008345;
+    border-color: #00763e;
+    color: #fff;
+    box-shadow: 0 0 0 0.2rem rgba(27, 146, 45, 0.5);
+}
+/* .active{
+    display: none;
+} */
+
+/* ----------------------------------------------- */
+
+/* ================ Mobile-Responsive ============== */
+@media only screen and (max-width: 991px) {
+    .wheel-popup-parent-div{
+        flex-direction: column;
+    }
+    .popup-screen-1{
+        transform: scale(1) translate(1%, -24%);
+        padding-left: 19px;
+        max-width: 328px;
+        z-index: 1;
+    }
+    .popup-screen-2{
+        transform: scale(1) translate(1%, -24%);
+        z-index: 1;
+    }
+}
+/* -------------------------------------------------- */
